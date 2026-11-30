@@ -1,5 +1,3 @@
-# Temporarily exclude CI/CD workflow
-.github/workflows/
 
 # Environment variables and secrets
 .env
