@@ -1,0 +1,20 @@
+# Temporarily exclude CI/CD workflow
+.github/workflows/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node.js dependencies
+node_modules/
+
+# Temporary files
+*.log
